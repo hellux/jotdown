@@ -83,7 +83,7 @@ $ make -C examples/jotdown_wasm run
 You may need to install [wasm-pack] and make sure your Rust compiler has the
 WebAssembly backend.
 
-[wasm-pack]: https://rustwasm.github.io/wasm-pack/
+[wasm-pack]: https://drager.github.io/wasm-pack/
 
 ## Status
 
